@@ -1,0 +1,4 @@
+streamlit>=1.35
+langchain-core>=0.3
+langgraph>=0.2
+# optional, for a real LLM:  anthropic
